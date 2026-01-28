@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roxo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="canvas">
+        <!-- Texto inicial -->
+        <div class="intro" id="intro">
+            <p>Algumas coisas são simples,<br>mas carregam significado.</p>
+        </div>
+        
+        <!-- Área de interação -->
+        <section class="interaction" id="interaction">
+            <!-- Frases -->
+            <div class="words" id="words"></div>
+            
+            <!-- Lírios -->
+            <div class="flowers" id="flowers"></div>
+            
+            <!-- Gato minimalista -->
+            <div class="cat" id="cat">
+                <svg width="48" height="40" viewBox="0 0 48 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 8 C20 4, 16 6, 14 12 C12 6, 8 4, 4 8 C4 16, 7 20, 11 22 L11 28 C11 32, 15 34, 24 34 C33 34, 37 32, 37 28 L37 22 C41 20, 44 16, 44 8 C40 4, 36 6, 34 12 C32 6, 28 4, 24 8 Z" 
+                          fill="none" 
+                          stroke="rgba(255, 255, 255, 0.4)" 
+                          stroke-width="1.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                    <!-- Olhos sutis -->
+                    <circle cx="18" cy="20" r="1" fill="rgba(255, 255, 255, 0.6)"/>
+                    <circle cx="30" cy="20" r="1" fill="rgba(255, 255, 255, 0.6)"/>
+                </svg>
+                <div class="cat-words" id="catWords"></div>
+            </div>
+        </section>
+        
+        <!-- Partículas -->
+        <div class="particles" id="particles"></div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
